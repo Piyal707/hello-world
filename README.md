@@ -1,2 +1,3 @@
-# hello-world
-My first Git repository for the DBMgt course.
+# Hello-world
+This is my first repository.
+I am looking forward to learning more.
