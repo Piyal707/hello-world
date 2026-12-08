@@ -1,3 +1,3 @@
 # Hello-world
 This is my first repository.
-I am learning Git for Business Intelligence.
+I am learning Git for Database Management and Business Intelligence.
